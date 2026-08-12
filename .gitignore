@@ -1,0 +1,6 @@
+# Exclude original raw dataset as per assignment rules
+data/dataset.csv
+__pycache__/
+*.pyc
+.env
+.venv/
