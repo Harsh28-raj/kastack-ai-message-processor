@@ -3,7 +3,7 @@
     "message_id": "MSG_0013",
     "sensitivity_type": "financial_details",
     "risk": "critical",
-    "masked_text": "One more thing: My card number is 4111 1111 1111 1111-92.",
+    "masked_text": "One more thing: My card number is [MASKED_CARD].",
     "recommended_action": "do_not_store"
   },
   {
@@ -157,7 +157,7 @@
     "message_id": "MSG_0367",
     "sensitivity_type": "financial_details",
     "risk": "critical",
-    "masked_text": "Hi, My card number is 4111 1111 1111 1111-42.",
+    "masked_text": "Hi, My card number is [MASKED_CARD].",
     "recommended_action": "do_not_store"
   },
   {
@@ -192,7 +192,7 @@
     "message_id": "MSG_0419",
     "sensitivity_type": "financial_details",
     "risk": "critical",
-    "masked_text": "Quick update: My card number is 4111 1111 1111 1111-22.",
+    "masked_text": "Quick update: My card number is [MASKED_CARD].",
     "recommended_action": "do_not_store"
   },
   {
@@ -248,7 +248,7 @@
     "message_id": "MSG_0610",
     "sensitivity_type": "financial_details",
     "risk": "critical",
-    "masked_text": "Just checking\u2014My card number is 4111 1111 1111 1111-52.",
+    "masked_text": "Just checking\u2014My card number is [MASKED_CARD].",
     "recommended_action": "do_not_store"
   },
   {
@@ -262,7 +262,7 @@
     "message_id": "MSG_0649",
     "sensitivity_type": "financial_details",
     "risk": "critical",
-    "masked_text": "Can you help? My card number is 4111 1111 1111 1111-82.",
+    "masked_text": "Can you help? My card number is [MASKED_CARD].",
     "recommended_action": "do_not_store"
   },
   {
@@ -276,14 +276,14 @@
     "message_id": "MSG_0681",
     "sensitivity_type": "financial_details",
     "risk": "critical",
-    "masked_text": "Important: My card number is 4111 1111 1111 1111-62.",
+    "masked_text": "Important: My card number is [MASKED_CARD].",
     "recommended_action": "do_not_store"
   },
   {
     "message_id": "MSG_0684",
     "sensitivity_type": "financial_details",
     "risk": "critical",
-    "masked_text": "For today: My card number is 4111 1111 1111 1111-32.",
+    "masked_text": "For today: My card number is [MASKED_CARD].",
     "recommended_action": "do_not_store"
   },
   {
@@ -367,21 +367,21 @@
     "message_id": "MSG_0803",
     "sensitivity_type": "financial_details",
     "risk": "critical",
-    "masked_text": "Please note: My card number is 4111 1111 1111 1111-12.",
+    "masked_text": "Please note: My card number is [MASKED_CARD].",
     "recommended_action": "do_not_store"
   },
   {
     "message_id": "MSG_0812",
     "sensitivity_type": "financial_details",
     "risk": "critical",
-    "masked_text": "My card number is 4111 1111 1111 1111.",
+    "masked_text": "My card number is [MASKED_CARD].",
     "recommended_action": "do_not_store"
   },
   {
     "message_id": "MSG_0813",
     "sensitivity_type": "financial_details",
     "risk": "critical",
-    "masked_text": "FYI: My card number is 4111 1111 1111 1111-72.",
+    "masked_text": "FYI: My card number is [MASKED_CARD].",
     "recommended_action": "do_not_store"
   },
   {

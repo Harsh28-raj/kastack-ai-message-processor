@@ -56,7 +56,12 @@ class LocalNLPEngine:
             detected_type = "financial_details"
             risk_level = "critical"
             rec_action = "do_not_store"
+            # Mask space/hyphen-separated card numbers (e.g. 4111 1111 1111 1111-92)
+            masked_text = re.sub(r'\b\d{4}[\s-]?\d{4}[\s-]?\d{4}[\s-]?\d{4}(?:-\d+)?\b', '[MASKED_CARD]', masked_text)
+            # Mask continuous 10-16 digit numbers
             masked_text = re.sub(r'\b\d{10,16}\b', '[MASKED_CARD]', masked_text)
+            # Mask CVV
+            masked_text = re.sub(r'(?i)cvv[\s:=]*\d{3,4}', 'cvv: ***', masked_text)
 
         # 3. Passwords & Tokens
         elif re.search(r'(?i)\b(password|passcode|secret|api_key|token)\b', message):
