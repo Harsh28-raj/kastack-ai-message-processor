@@ -133,7 +133,11 @@ All outputs are in the `outputs/` directory as JSON arrays:
 
 ## AI Tool Usage Declaration
 
-> [FILL IN: List which AI tools were used during development, e.g. Claude/ChatGPT/Copilot, and for what parts — code generation, debugging, documentation, UI styling, etc.]
+AI-assisted development tools were used during this project in the following areas:
+
+- **Antigravity (AI IDE Agent):** Used for scaffolding initial project structure, generating boilerplate Streamlit UI code, writing custom CSS for the dark SaaS dashboard theme, iterating on regex patterns for OTP/card masking fixes, and assembling this README documentation.
+- **Core NLP Architecture:** The classification priority hierarchy, regex pattern definitions, sensitivity detection logic, and task extraction rules were designed and verified by the candidate. AI tools assisted with code generation and debugging, but the classification design decisions (category ordering, confidence tiers, masking strategies) were candidate-directed.
+- **UI/Frontend:** The premium dark-themed Streamlit dashboard (glassmorphism cards, custom CSS, Plotly charts, HTML badge components) was generated with AI assistance and manually reviewed for correctness.
 
 ---
 
